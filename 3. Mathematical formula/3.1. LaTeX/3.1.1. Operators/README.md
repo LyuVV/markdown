@@ -1,4 +1,4 @@
-| Markdown Syntax       |	Rendered Output   |
+| LaTeX Syntax          |	Rendered Output   |
 |-----------------------|-------------------|
 |  ```$x + y$```      	|	$x + y$           |
 |  ```$x - y$```      	|	$x - y$           |

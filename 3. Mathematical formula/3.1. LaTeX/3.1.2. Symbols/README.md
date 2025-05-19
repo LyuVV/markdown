@@ -19,3 +19,21 @@
 | ```  $a \Rightarrow b$ ```            |  $a \Rightarrow b$           |
 | ```  $a \Longrightarrow b$ ```        |  $a \Longrightarrow b$       |
 | ```  $a \propto b$ ```                |  $a \propto b$               |  
+| ```  $\bar a$ ```                     |  $\bar a$                    |
+| ```  $\tilde a$ ```                   |  $\tilde a$                  |
+| ```  $\breve a$ ```                   |  $\breve a$                  |
+| ```  $\hat a$ ```                     |  $\hat a$                    |
+| ```  $a^ \prime$ ```                  |  $a^ \prime$                 |
+| ```  $a^ \dagger$ ```                 |  $a^ \dagger$                |
+| ```  $a^ \ast$ ```                    |  $a^ \ast$                   |
+| ```  $a^ \star$ ```                   |  $a^ \star$                  |
+| ```  $\mathcal A$ ```                 |  $\mathcal A$                |
+| ```  $\mathrm a$ ```                  |  $\mathrm a$                 |
+| ```  $\cdots$ ```                     |  $\cdots$                    |
+| ```  $\vdots$ ```                     |  $\vdots$                    |
+| ```   \#  ```                         |   \#                         |
+| ```   \$  ```                         |   \$                         |
+| ```   \%  ```                         |   \%                         |
+| ```   \&  ```                         |   \&                         |
+| ```   \{ \}  ```                      |   \{ \}                      |
+| ```   \_  ```                         |   \_                         |

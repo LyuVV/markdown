@@ -8,3 +8,4 @@
   - [3.1. LaTeX](https://github.com/LyuVV/markdown/tree/main/3.%20Mathematical%20formula/3.1.%20LaTeX)
     - [3.1.1. Operators](https://github.com/LyuVV/markdown/tree/main/3.%20Mathematical%20formula/3.1.%20LaTeX/3.1.1.%20Operators)
     - [3.1.2. Symbols](https://github.com/LyuVV/markdown/tree/main/3.%20Mathematical%20formula/3.1.%20LaTeX/3.1.2.%20Symbols)
+    - [3.1.3. Greek alphabets](https://github.com/LyuVV/markdown/tree/main/3.%20Mathematical%20formula/3.1.%20LaTeX/3.1.3.%20Greek%20alphabets)

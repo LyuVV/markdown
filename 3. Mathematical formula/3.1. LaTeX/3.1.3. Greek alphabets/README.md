@@ -2,7 +2,7 @@
 
 Greek letters in LaTeX with common alternative forms.
 
-[🏠 Main](../../../README.md) · [📁 3.1. LaTeX](../README.md) · [📁 3. Mathematical formula](../../)
+[🏠 Main](../../../README.md) · [📁 3. Mathematical formula](../../) · [📁 3.1. LaTeX](../README.md)
 
 | Capital Syntax | Capital Rendered | Small Syntax | Small Rendered | Alternative Syntax | Alternative Rendered |
 |----------------|------------------|--------------|----------------|--------------------|----------------------|

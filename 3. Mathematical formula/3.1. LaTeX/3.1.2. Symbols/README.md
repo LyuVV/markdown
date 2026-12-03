@@ -2,7 +2,7 @@
 
 Common LaTeX symbols, relations and modifiers.
 
-[🏠 Main](../../../README.md) · [📁 3.1. LaTeX](../README.md) · [📁 3. Mathematical formula](../../)
+[🏠 Main](../../../README.md) · [📁 3. Mathematical formula](../../) · [📁 3.1. LaTeX](../README.md)
 
 | Syntax | Rendered |
 |--------|----------|

@@ -1,25 +1,31 @@
-# Bold Text
+# Text Formatting
 
-|   Markdown Syntax    | Rendered Output |
-|----------------------|-----------------|
-| ```**bold text**```  | **bold text**   |
-| ```__bold text__```  | __bold text__   |
-| ```inline**text**bold``` | inline**text**bold  |
+Bold, italic and combined emphasis.
 
-# Italic Text
+[🏠 Main](../../README.md) · [📁 1. Basic Syntax](../)
 
-|   Markdown Syntax    | Rendered Output |
-|----------------------|-----------------|
-| ```*italic text*```  | *italic text*   |
-| ```_italic text_```  | _italic text_   |
-| ```inline*text*italic``` | inline*text*italic  |
+## Bold
 
-# Bold and Italic Text
+| Syntax | Rendered |
+|--------|----------|
+| `**bold text**` | **bold text** |
+| `__bold text__` | __bold text__ |
+| `inline**text**bold` | inline**text**bold |
 
-|   Markdown Syntax    | Rendered Output |
-|----------------------|-----------------|
-| ```___formatted text___```  | ___formatted text___   |
-| ```__*formatted text*__```  | __*formatted text*__   |
-| ```_**formatted text**_```  | _**formatted text**_   |
-| ```***formatted text***```  | ***formatted text***   |
-| ```inline***text***formatted``` | inline***text***formatted  |
+## Italic
+
+| Syntax | Rendered |
+|--------|----------|
+| `*italic text*` | *italic text* |
+| `_italic text_` | _italic text_ |
+| `inline*text*italic` | inline*text*italic |
+
+## Bold and Italic
+
+| Syntax | Rendered |
+|--------|----------|
+| `___formatted text___` | ___formatted text___ |
+| `__*formatted text*__` | __*formatted text*__ |
+| `_**formatted text**_` | _**formatted text**_ |
+| `***formatted text***` | ***formatted text*** |
+| `inline***text***formatted` | inline***text***formatted |

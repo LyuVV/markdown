@@ -1,6 +1,6 @@
 # Text Formatting
 
-Bold, italic and combined emphasis.
+Bold, italic, combined emphasis and strikethrough.
 
 [🏠 Main](../../README.md) · [📁 1. Basic Syntax](../)
 
@@ -29,3 +29,9 @@ Bold, italic and combined emphasis.
 | `_**formatted text**_` | _**formatted text**_ |
 | `***formatted text***` | ***formatted text*** |
 | `inline***text***formatted` | inline***text***formatted |
+
+## Strikethrough
+
+| Syntax | Rendered |
+|--------|----------|
+| `~~strikethrough~~` | ~~strikethrough~~ |

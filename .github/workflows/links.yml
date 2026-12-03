@@ -1,0 +1,42 @@
+name: Check links
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+      - name: Verify relative Markdown links
+        run: |
+          python3 - <<'PY'
+          import pathlib
+          import re
+          import sys
+          from urllib.parse import unquote
+
+          root = pathlib.Path.cwd()
+          broken: list[str] = []
+
+          for md in sorted(root.rglob("*.md")):
+              text = md.read_text(encoding="utf-8")
+              for match in re.finditer(r"\]\(([^)]+)\)", text):
+                  url = unquote(match.group(1))
+                  if re.match(r"^https?://", url):
+                      continue
+                  target = (md.parent / url.split("#")[0]).resolve()
+                  if not target.exists():
+                      broken.append(f"{md.relative_to(root)} -> {url}")
+
+          if broken:
+              print("Broken links:")
+              print(*broken, sep="\n")
+              sys.exit(1)
+          print("All relative links resolve.")
+          PY
